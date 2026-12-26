@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "MusicMotion 主窗口默认权限（前端调用自带命令 + 监听 midi-message 事件）",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
